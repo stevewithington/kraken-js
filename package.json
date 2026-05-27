@@ -60,8 +60,8 @@
   },
   "devDependencies": {
     "consolidate": "^0.15.1",
-    "dustjs-linkedin": "^2.6.2",
-    "ejs": "^2.3.1",
+    "dustjs-linkedin": "^3.0.1",
+    "ejs": "^6.0.1",
     "express": "^4.8.4",
     "istanbul": "^0.4.5",
     "jade": "^1.9.2",
